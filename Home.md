@@ -11,3 +11,9 @@
 # Creating a view
 * python3 manage.py startapp todo
 
+# Create migrations
+* python3 manage.py makemigrations # convert to sql commands in our database
+* python3 manage.py makemigrations --dry-run # lets you see what the command will do, but does not actually do anything
+* python3 manage.py showmigrations # tells us what migrations need to be applied
+* python3 manage.py migrate (--plan) # sets up users groups and permissions table and alters some fields on those tables
+
