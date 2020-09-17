@@ -3,7 +3,7 @@
 * Getting started with django  [here](https://docs.djangoproject.com/en/3.1/intro/tutorial01/)
 
 # Setting up the Admin Environment
-* * python manage.py createsuperuser
+* python manage.py createsuperuser
 > *  admin/django_149
 > *  python manage.py runserver
 > *  The site should be visible at; http://127.0.0.1:8000/admin/
