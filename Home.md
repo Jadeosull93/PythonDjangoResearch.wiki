@@ -8,3 +8,6 @@
 > *  python manage.py runserver
 > *  The site should be visible at; http://127.0.0.1:8000/admin/
 
+# Creating a view
+* python3 manage.py startapp todo
+
