@@ -17,3 +17,10 @@
 * python3 manage.py showmigrations # tells us what migrations need to be applied
 * python3 manage.py migrate (--plan) # sets up users groups and permissions table and alters some fields on those tables
 
+MySQL
+
+# Setting up MySQL with Python
+* sudo apt-get install libmysqlclient-dev
+* sudo apt-get install libmysqlclient-dev python-dev
+* pip3 install pymysql
+* pip install mysqlclient
