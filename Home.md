@@ -24,3 +24,8 @@ MySQL
 * sudo apt-get install libmysqlclient-dev python-dev
 * pip3 install pymysql
 * pip install mysqlclient
+
+# Logging in to MySQL
+* pip install mysqlclient
+* SHOW DATABASES;
+* CREATE DATABASE hello_world; #create a new database
