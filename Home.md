@@ -29,3 +29,24 @@ MySQL
 * pip install mysqlclient
 * SHOW DATABASES;
 * CREATE DATABASE hello_world; #create a new database
+* CREATE USER 'djangouser'@'localhost' IDENTIFIED WITH mysql_native_password BY 'djangouser90';
+* GRANT ALL ON hello_world.* TO 'djangouser'@'localhost';
+* Add the following to the settings.py
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'OPTIONS': {
+            'read_default_file': '/etc/mysql/my.cnf',
+        },
+    }
+}
+* sudo nano /etc/mysql/my.cnf
+* Add this:
+`[client]`
+`database = hello_world`
+`user = djangouser`
+`password = djangouser90`
+`default-character-set = utf8`
+* sudo systemctl daemon-reload
+* sudo systemctl restart mysql
+* 
