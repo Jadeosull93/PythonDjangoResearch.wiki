@@ -32,14 +32,14 @@ MySQL
 * CREATE USER 'djangouser'@'localhost' IDENTIFIED WITH mysql_native_password BY 'djangouser90';
 * GRANT ALL ON hello_world.* TO 'djangouser'@'localhost';
 * Add the following to the settings.py
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.mysql',
-        'OPTIONS': {
-            'read_default_file': '/etc/mysql/my.cnf',
-        },
-    }
-}
+`DATABASES = {`
+    `'default': {`
+        `'ENGINE': 'django.db.backends.mysql',`
+        `'OPTIONS': {`
+            `'read_default_file': '/etc/mysql/my.cnf',`
+        `},`
+    `}`
+`}`
 * sudo nano /etc/mysql/my.cnf
 * Add this:
 `[client]`
