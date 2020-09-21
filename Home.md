@@ -11,6 +11,12 @@
 # Creating a view
 * python3 manage.py startapp todo
 
+
+# Creating a model
+* To register a model with the admin class we can use 
+`from .models import Question<br/>`
+`admin.site.register(Question)<br/>`
+
 # Create migrations
 * python3 manage.py makemigrations # convert to sql commands in our database
 * python3 manage.py makemigrations --dry-run # lets you see what the command will do, but does not actually do anything
