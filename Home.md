@@ -24,7 +24,7 @@
 * python3 manage.py migrate (--plan) # sets up users groups and permissions table and alters some fields on those tables
 
 # Security Considerations
-* To prevent cross site scripting we use the { %% csrf_token %% } 
+* To prevent cross site scripting we use the { %% csrf_token %% } when posting data, if this is missing, django will throw an error.
 
 # PEP8 Coding guidelines
 * [PEP8 Coding Guidelines](https://www.python.org/dev/peps/pep-0008/)
