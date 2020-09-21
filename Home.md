@@ -23,6 +23,9 @@
 * python3 manage.py showmigrations # tells us what migrations need to be applied
 * python3 manage.py migrate (--plan) # sets up users groups and permissions table and alters some fields on those tables
 
+
+PEP8 Coding guidelines
+* [PEP8 Coding Guidelines](https://www.python.org/dev/peps/pep-0008/)
 MySQL
 
 # Setting up MySQL with Python
