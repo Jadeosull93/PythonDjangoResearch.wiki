@@ -41,7 +41,8 @@ to the settings.py file<br/>
 > *  python manage.py runserver
 > *  The site should be visible at; http://127.0.0.1:8000/admin/
 
-
+# The Django Shell
+* It is possible to launch an interactive shell for your project by using the command: _python manage.py shell_. This allows you to interact with you project and models on the command line.
 
 
 # Create migrations
