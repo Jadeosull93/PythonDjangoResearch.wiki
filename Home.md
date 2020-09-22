@@ -22,7 +22,17 @@
 `]`<br/>
 * We then add a similar route from the site level url to the index page for the products view.
 
-
+# Creating a model
+* Add a class definition for our product model to models.py in the products directory<br/>
+`class Product(models.Model): #we inherit the base model`<br/>
+    `product_name = models.CharField(max_length=255)`<br/>
+* register this application with the settings file by adding<br/>
+`INSTALLED_APPS = [`<br/>
+    `'products.apps.ProductsConfig',`<br/>
+to the settings.py file<br/>
+* To register a model with the admin class we can use <br/>
+`from .models import Product`<br/>
+`admin.site.register(Product)`<br/>
 
 
 # Setting up the Admin Environment
@@ -31,14 +41,8 @@
 > *  python manage.py runserver
 > *  The site should be visible at; http://127.0.0.1:8000/admin/
 
-# Creating a view
-* python3 manage.py startapp todo
 
 
-# Creating a model
-* To register a model with the admin class we can use 
-`from .models import Question`<br/>
-`admin.site.register(Question)`<br/>
 
 # Create migrations
 * python3 manage.py makemigrations # convert to sql commands in our database
@@ -51,15 +55,15 @@
 
 # PEP8 Coding guidelines
 * [PEP8 Coding Guidelines](https://www.python.org/dev/peps/pep-0008/)
-MySQL
 
-# Setting up MySQL with Python
+# MySQL
+## Setting up MySQL with Python and Django
 * sudo apt-get install libmysqlclient-dev
 * sudo apt-get install libmysqlclient-dev python-dev
 * pip3 install pymysql
 * pip install mysqlclient
 
-# Logging in to MySQL
+## Logging in to MySQL
 * pip install mysqlclient
 * sudo mysql -u root
 * SHOW DATABASES;
