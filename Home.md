@@ -61,10 +61,11 @@ MySQL
 
 # Logging in to MySQL
 * pip install mysqlclient
+* sudo mysql -u root
 * SHOW DATABASES;
-* CREATE DATABASE hello_world; #create a new database
+* CREATE DATABASE ffl_database; #create a new database
 * CREATE USER 'djangouser'@'localhost' IDENTIFIED WITH mysql_native_password BY 'djangouser90';
-* GRANT ALL ON hello_world.* TO 'djangouser'@'localhost';
+* GRANT ALL ON ffl_database.* TO 'djangouser'@'localhost';
 * Add the following to the settings.py<br/>
 `DATABASES = {`<br/>
     `'default': {`<br/>
