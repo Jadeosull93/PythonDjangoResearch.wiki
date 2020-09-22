@@ -65,7 +65,7 @@ MySQL
 * CREATE DATABASE hello_world; #create a new database
 * CREATE USER 'djangouser'@'localhost' IDENTIFIED WITH mysql_native_password BY 'djangouser90';
 * GRANT ALL ON hello_world.* TO 'djangouser'@'localhost';
-* Add the following to the settings.py
+* Add the following to the settings.py<br/>
 `DATABASES = {`<br/>
     `'default': {`<br/>
         `'ENGINE': 'django.db.backends.mysql',`<br/>
