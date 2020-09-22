@@ -2,6 +2,29 @@
 * Setting up virtual environments on Ubuntu 18:04: [here](https://vsupalov.com/developing-with-python3-8-on-ubuntu-18-04/)
 * Getting started with django  [here](https://docs.djangoproject.com/en/3.1/intro/tutorial01/)
 
+# Creating a new Project
+* django-admin startproject ffl
+* Start your project with: django-admin startproject ffl
+* Confirm it is running by browsing to http://127.0.0.1:8000/
+* You should see a message: The install worked successfully! Congratulations! on your browser screen.
+
+# Creating the first App
+* python manage.py startapp products # this is an application which will display available products.
+* This creates a new products directory
+
+# Creating the first view
+* Add the following to the the view.py file in the products directory<br/>
+` def index(request):`<br/>
+    `return HttpResponse("You're at the products index.") `<br/>
+* We now add a url to the urls.py to point to this view.<br/>
+` urlpatterns = [`<br/>
+    `path('', views.index, name='index'), `<br/>
+`]`<br/>
+* We then add a similar route from the site level url to the index page for the products view.
+
+
+
+
 # Setting up the Admin Environment
 * python manage.py createsuperuser
 > *  admin/django_149
