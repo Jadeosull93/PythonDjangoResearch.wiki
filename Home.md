@@ -37,10 +37,10 @@ to the settings.py file<br/>
 * python manage.py createsuperuser
 > *  admin/django_149
 > *  python manage.py runserver
-> *  The site should be visible at; http://127.0.0.1:8000/admin/
 * To register a model with the admin class we can use <br/>
 `from .models import Product`<br/>
 `admin.site.register(Product)`<br/>
+*  The site should be visible at; http://127.0.0.1:8000/admin/
 
 # The Django Shell
 * It is possible to launch an interactive shell for your project by using the command: _python manage.py shell_. This allows you to interact with you project and models on the command line.
