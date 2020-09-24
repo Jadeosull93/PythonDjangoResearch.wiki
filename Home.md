@@ -43,14 +43,14 @@ to the settings.py file<br/>
     `<p>No products are available.</p>`<br/>
 `{% endif %}`<br/>
 * Add a route for this template to view.py file<br/>
-def index(request):<br/>
-    products_list = Product.objects.order_by('?')[:5] #retrieve last 5 items randomly<br/>
-    template = loader.get_template('products/products.html')<br/>
-    context = {<br/>
-        'products_list': products_list,<br/>
-    }<br/>
-    logger.debug('Product Views:  ' + str(products_list.count()) )<br/>
-    return HttpResponse(template.render(context, request))<br/>
+'def index(request):'<br/>
+    `products_list = Product.objects.order_by('?')[:5] #retrieve last 5 items randomly`<br/>
+    `template = loader.get_template('products/products.html')`<br/>
+    `context` = {<br/>
+    `    'products_list': products_list,`<br/>
+    `}`<br/>
+    `logger.debug('Product Views:  ' + str(products_list.count()) )`<br/>
+    `return HttpResponse(template.render(context, request))`<br/>
 
 # Setting up the Admin Environment
 * python manage.py createsuperuser
