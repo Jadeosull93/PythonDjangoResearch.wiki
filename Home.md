@@ -43,7 +43,7 @@ to the settings.py file<br/>
     `<p>No products are available.</p>`<br/>
 `{% endif %}`<br/>
 * Add a route for this template to view.py file<br/>
-'def index(request):'<br/>
+`def index(request):`<br/>
     `products_list = Product.objects.order_by('?')[:5] #retrieve last 5 items randomly`<br/>
     `template = loader.get_template('products/products.html')`<br/>
     `context` = {<br/>
