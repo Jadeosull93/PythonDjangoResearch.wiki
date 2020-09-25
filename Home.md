@@ -82,7 +82,9 @@ to the settings.py file<br/>
 * By default, the software creates a postgres user, once you successfully install the database system. This user account has the default ‘postgres’ role.
 * Login to the database with: sudo su - postgres
 * To open a PostgreSQL terminal do psql
-* 
+* CREATE DATABASE ffl_database;
+* Confirm creation with \list
+
 
 # MySQL
 ## Setting up MySQL with Python and Django
