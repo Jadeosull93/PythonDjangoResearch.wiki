@@ -84,6 +84,13 @@ to the settings.py file<br/>
 * To open a PostgreSQL terminal do psql
 * CREATE DATABASE ffl_database;
 * Confirm creation with \list
+* create user djangouser password 'djangouser90';
+* GRANT ALL PRIVILEGES ON database ffl_database TO djangouser;
+
+# Setting up pgadmin
+* Browse to http://127.0.0.1:34661/browser/
+* Set a password: djangouser90
+
 
 
 # MySQL
