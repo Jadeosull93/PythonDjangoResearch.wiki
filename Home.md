@@ -92,6 +92,22 @@ to the settings.py file<br/>
 * Set a password: djangouser90
 
 
+# Interfacing PostreSQL to Django
+* sudo apt-get install libpq-dev
+* pip install psycopg2
+* Add the following definition to the settings.py file:<br/>
+`DATABASES = {`<br/>
+    `'default': {`<br/>
+        `'ENGINE': 'django.db.backends.postgresql_psycopg2',`<br/>
+        `'NAME': 'ffl_database', `<br/>
+        `'USER': 'djangouser', `<br/>
+        `'PASSWORD': 'djangouser90',`<br/>
+        `'HOST': '127.0.0.1', `<br/>
+        `'PORT': '5432',`<br/>
+    `}`<br/>
+`}`<br/>
+
+
 
 # MySQL
 ## Setting up MySQL with Python and Django
