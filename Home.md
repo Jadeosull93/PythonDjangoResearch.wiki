@@ -88,6 +88,8 @@ to the settings.py file<br/>
 * GRANT ALL PRIVILEGES ON database ffl_database TO djangouser;
 
 # Setting up pgadmin
+* sudo apt install pgadmin4-web
+* sudo /usr/pgadmin4/bin/setup-web.sh
 * Browse to http://127.0.0.1:34661/browser/
 * Set a password: djangouser90
 
