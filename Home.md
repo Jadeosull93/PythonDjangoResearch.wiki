@@ -145,3 +145,13 @@ to the settings.py file<br/>
 * sudo systemctl daemon-reload
 * sudo systemctl restart mysql
 * MariaDB's Strict Mode fixes many data integrity problems in MariaDB, such as data truncation upon insertion, by escalating warnings into errors. It is strongly recommended you activate it. [See here](https://docs.djangoproject.com/en/3.1/ref/databases/#mysql-sql-mode): 
+
+
+# GIT
+## Adding the project to GIT
+* git init
+* git add .
+* touch .gitignore (use template[Here](git remote add origin https://git@github.com:Jadeosull93/FitForLife.git))
+* git commit -m "First Commit"
+* git remote add origin https://git@github.com:Jadeosull93/FitForLife.git
+* git remote -v 
