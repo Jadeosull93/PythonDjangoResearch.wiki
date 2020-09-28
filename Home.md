@@ -120,6 +120,17 @@ to the settings.py file<br/>
 * sudo apt-get install libmysqlclient-dev python-dev
 * pip3 install pymysql
 * pip install mysqlclient
+## Creating the Heroku Postgresql app
+* heroku login -i
+* heroku apps:create django-ffl-app --region eu
+* checks its status with: heroku apps
+* Now go to https://dashboard.heroku.com/apps/django-ffl-app/resources
+* In the Add on section search for heroku-postgresql
+* Install it then go to https://dashboard.heroku.com/apps/django-ffl-app/settings and click reveal config vars
+* You can find the Database URL here and it will be something like; postgres://bmhukkzcvbrudo:f0...09b91a12d869da.........e90906bf522e82621b6a4b7a3...92d8a209@ec2-54-246-115-40.eu-west-1.compute.amazonaws.com:5..2/dcr08.......
+* Now install pip3 install dj_database_url
+* heroku config will reveal the database string also
+
 
 ## Logging in to MySQL
 * pip install mysqlclient
