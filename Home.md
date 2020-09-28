@@ -97,6 +97,7 @@ to the settings.py file<br/>
 # Interfacing PostreSQL to Django
 * sudo apt-get install libpq-dev
 * pip install psycopg2
+* pip3 install psycopg2-binary
 * Add the following definition to the settings.py file:<br/>
 `DATABASES = {`<br/>
     `'default': {`<br/>
@@ -109,7 +110,9 @@ to the settings.py file<br/>
     `}`<br/>
 `}`<br/>
 
-
+# Setting up for Heroku
+* pip3 install gunicorn
+* pip3 freeze --local > requirements.txt
 
 # MySQL
 ## Setting up MySQL with Python and Django
