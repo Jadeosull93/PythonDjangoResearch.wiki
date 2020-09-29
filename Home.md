@@ -130,7 +130,13 @@ to the settings.py file<br/>
 * You can find the Database URL here and it will be something like; postgres://bmhukkzcvbrudo:f0...09b91a12d869da.........e90906bf522e82621b6a4b7a3...92d8a209@ec2-54-246-115-40.eu-west-1.compute.amazonaws.com:5..2/dcr08.......
 * Now install pip3 install dj_database_url
 * heroku config will reveal the database string also
+* Add the following to the top of the settings.py file: import dj_database_url
+* Add the following definition for the postgreSQL cloud hosted database: <br>/
+`DATABASES = {     'default': { dj_datapbase_url_parse('postgres://bmhu......do:f0efd09b91a1...............90906bf522e82621b6a4b7a3712c992d8a209@ec2-54-246-115-40.eu-west-1.compute.amazonaws.com:..32/dc......67p5k70')`
 
+    `}`
+`}`<br>/
+*
 
 ## Logging in to MySQL
 * pip install mysqlclient
