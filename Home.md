@@ -114,12 +114,7 @@ to the settings.py file<br/>
 * pip3 install gunicorn
 * pip3 freeze --local > requirements.txt
 
-# MySQL
-## Setting up MySQL with Python and Django
-* sudo apt-get install libmysqlclient-dev
-* sudo apt-get install libmysqlclient-dev python-dev
-* pip3 install pymysql
-* pip install mysqlclient
+
 ## Creating the Heroku Postgresql app
 * heroku login -i
 * heroku apps:create django-ffl-app --region eu
@@ -141,6 +136,13 @@ to the settings.py file<br/>
 * git commit -m "Adding Procfile for Heroku"
 * we can now push to Heroku with: git push heroku master
 
+
+# MySQL
+## Setting up MySQL with Python and Django
+* sudo apt-get install libmysqlclient-dev
+* sudo apt-get install libmysqlclient-dev python-dev
+* pip3 install pymysql
+* pip install mysqlclient
 
 ## Logging in to MySQL
 * pip install mysqlclient
