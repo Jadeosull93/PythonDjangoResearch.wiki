@@ -131,7 +131,7 @@ to the settings.py file<br/>
 `}`<br>/
 * Disable the requirement to collect static files: heroku config:set DISABLE_COLLECTSTATIC=1
 * we now need to create a Procfile with the following content: <br>/
-`web: gunicorn django_todo.wsgi:application`<br>/
+`web: gunicorn ffl.wsgi:application`<br>/
 * git add Procfile
 * git commit -m "Adding Procfile for Heroku"
 * we can now push to Heroku with: git push heroku master
