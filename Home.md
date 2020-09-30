@@ -132,11 +132,15 @@ to the settings.py file<br/>
 * heroku config will reveal the database string also
 * Add the following to the top of the settings.py file: import dj_database_url
 * Add the following definition for the postgreSQL cloud hosted database: <br>/
-`DATABASES = {     'default': { dj_datapbase_url_parse('postgres://bmhu......do:f0efd09b91a1...............90906bf522e82621b6a4b7a3712c992d8a209@ec2-54-246-115-40.eu-west-1.compute.amazonaws.com:..32/dc......67p5k70')`
-
-    `}`
+`DATABASES = {     'default':  dj_database_ur.parse('postgres://bmhu......do:f0efd09b91a1...............90906bf522e82621b6a4b7a3712c992d8a209@ec2-54-246-115-40.eu-west-1.compute.amazonaws.com:..32/dc......67p5k70')`
 `}`<br>/
-*
+* Disable the requirement to collect static files: heroku config:set DISABLE_COLLECTSTATIC=1
+* we now need to create a Procfile with the following content: <br>/
+`web: gunicorn django_todo.wsgi:application`<br>/
+* git add Procfile
+* git commit -m "Adding Procfile for Heroku"
+* we can now push to Heroku with: git push heroku master
+
 
 ## Logging in to MySQL
 * pip install mysqlclient
