@@ -132,8 +132,10 @@ to the settings.py file<br/>
 * Disable the requirement to collect static files: heroku config:set DISABLE_COLLECTSTATIC=1
 * we now need to create a Procfile with the following content: <br>/
 `web: gunicorn ffl.wsgi:application`<br>/
+* Add the Heroku Hostname to our settings.py file: ALLOWED_HOSTS = ['django-ffl-app.herokuapp.com']"
 * git add Procfile
-* git commit -m "Adding Procfile for Heroku"
+* git add settings.py 
+* git commit -m "Adding Procfile for Heroku and heroku hostname to allowed apps"
 * we can now push to Heroku with: git push heroku master
 
 
