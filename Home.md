@@ -73,6 +73,8 @@ to the settings.py file<br/>
 
 # Security Considerations
 * To prevent cross site scripting we use the { %% csrf_token %% } when posting data, if this is missing, django will throw an error.
+* Generating a secret key use this [Generator](https://miniwebtool.com/django-secret-key-generator/)
+* Add this to the GitPod and Heroku Environments or use two separate keys.
 
 # PEP8 Coding guidelines
 * [PEP8 Coding Guidelines](https://www.python.org/dev/peps/pep-0008/)
