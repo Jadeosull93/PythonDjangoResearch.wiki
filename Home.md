@@ -112,6 +112,9 @@ to the settings.py file<br/>
     `}`<br/>
 `}`<br/>
 
+
+# Logging in Django
+* A guide to configuring logging is here: [Logging Configuration](https://docs.djangoproject.com/en/3.1/topics/logging/)
 # Setting up for Heroku
 * pip3 install gunicorn
 * pip3 freeze --local > requirements.txt
