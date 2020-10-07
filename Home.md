@@ -119,7 +119,8 @@ to the settings.py file<br/>
 * pip3 install gunicorn
 * pip3 freeze --local > requirements.txt
 
-
+# Setting up on Heroku
+[Guide to setting up on Heroku](https://github.com/codingforentrepreneurs/Guides/blob/master/all/Heroku_Django_Deployment_Guide.md)
 ## Creating the Heroku Postgresql app
 * heroku login -i
 * heroku apps:create django-ffl-app --region eu
