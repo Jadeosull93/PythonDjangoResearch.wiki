@@ -94,6 +94,7 @@ to the settings.py file<br/>
 * sudo /usr/pgadmin4/bin/setup-web.sh
 * Browse to http://127.0.0.1:34661/browser/
 * Set a password: djangouser90
+[Setting up pgadmin with Heroku](https://www.jhipster.tech/tips/028_tip_pgadmin_heroku.html)
 
 
 # Interfacing PostreSQL to Django
