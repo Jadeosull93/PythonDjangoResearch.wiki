@@ -98,9 +98,12 @@ to the settings.py file<br/>
 [Setting up pgadmin with Heroku](https://www.jhipster.tech/tips/028_tip_pgadmin_heroku.html)
 
 # Creating database diagrams
+* sudo apt install default-jre
 * http://schemaspy.org/
 * [Instructions for setting it up](https://stackoverflow.com/questions/3223770/tools-to-generate-database-tables-diagram-with-postgresql)
 * Launching is as follows: java -jar schemaspy-6.0.0-rc2.jar -t pgsql -db database_name -host myhost:myport -u username -p password -o ./schemaspy -dp postgresql-9.3-1100.jdbc3.jar -s public -noads
+* java -jar schemaspy-6.1.0.jar -t pgsql -db ffl_database -host 127.0.0.1:5432 -u djangouser -p djangouser90 -o ./schemaspy -dp ./postgresql-42.2.18.jar -s public -noads
+
 
 # Interfacing PostreSQL to Django
 * sudo apt-get install libpq-dev
