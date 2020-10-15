@@ -97,6 +97,10 @@ to the settings.py file<br/>
 * Set a password: djangouser90
 [Setting up pgadmin with Heroku](https://www.jhipster.tech/tips/028_tip_pgadmin_heroku.html)
 
+# Creating database diagrams
+* http://schemaspy.org/
+* [Instructions for setting it up](https://stackoverflow.com/questions/3223770/tools-to-generate-database-tables-diagram-with-postgresql)
+* Launching is as follows: java -jar schemaspy-6.0.0-rc2.jar -t pgsql -db database_name -host myhost:myport -u username -p password -o ./schemaspy -dp postgresql-9.3-1100.jdbc3.jar -s public -noads
 
 # Interfacing PostreSQL to Django
 * sudo apt-get install libpq-dev
