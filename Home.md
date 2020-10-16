@@ -153,6 +153,10 @@ to the settings.py file<br/>
 * git commit -m "Adding Procfile for Heroku and heroku hostname to allowed apps"
 * we can now push to Heroku with: git push heroku master
 
+## Connecting to Heroku Database from the Heroku CLI:
+* heroku pg:psql
+* It will select the default database
+* You can issue SQL commands:  select product_name from public.products_product;
 
 # MySQL
 ## Setting up MySQL with Python and Django
