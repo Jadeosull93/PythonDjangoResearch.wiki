@@ -157,7 +157,7 @@ to the settings.py file<br/>
 * heroku pg:psql
 * It will select the default database
 * You can issue SQL commands:  select product_name from public.products_product;
-
+* A guide to using the cli is [Here](https://devcenter.heroku.com/articles/heroku-postgresql#using-the-cli)
 # MySQL
 ## Setting up MySQL with Python and Django
 * sudo apt-get install libmysqlclient-dev
