@@ -89,6 +89,8 @@ to the settings.py file<br/>
 * Confirm creation with \list
 * create user djangouser password 'djangouser90';
 * GRANT ALL PRIVILEGES ON database ffl_database TO djangouser;
+* connect to a database in psql with \c ffl_database or \connect ffl_database
+* \dt will show all of the tables;
 
 # Setting up pgadmin
 * sudo apt install pgadmin4-web
