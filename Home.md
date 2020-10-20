@@ -91,6 +91,9 @@ to the settings.py file<br/>
 * GRANT ALL PRIVILEGES ON database ffl_database TO djangouser;
 * connect to a database in psql with \c ffl_database or \connect ffl_database
 * \dt will show all of the tables;
+* Modifying the database config: use sudo locate pg_hba.conf then nano  /etc/postgresql/12/main/pg_hba.conf
+* dumping the database: 
+* Restarting the local instance: sudo service postgresql restart
 
 # Setting up pgadmin
 * sudo apt install pgadmin4-web
