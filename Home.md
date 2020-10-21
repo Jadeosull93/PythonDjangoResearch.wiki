@@ -94,6 +94,8 @@ to the settings.py file<br/>
 * Modifying the database config: use sudo locate pg_hba.conf then nano  /etc/postgresql/12/main/pg_hba.conf
 * dumping the database: 
 * Restarting the local instance: sudo service postgresql restart
+* Execute the following \i command to run the SQL file: \i \path\TO\file_name.sql
+
 
 # Setting up pgadmin
 * sudo apt install pgadmin4-web
