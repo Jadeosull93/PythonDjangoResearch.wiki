@@ -167,7 +167,8 @@ to the settings.py file<br/>
 * A guide to using the cli is [Here](https://devcenter.heroku.com/articles/heroku-postgresql#using-the-cli)
 * Dumping Database in plain Text format: [Here](https://stackoverflow.com/questions/22887524/how-can-i-get-a-plain-text-postgres-database-dump-on-heroku)
 * 
-
+# CRUD Operation
+* [Single Model Records](https://www.webforefront.com/django/singlemodelrecords.html)
 
 # MySQL
 ## Setting up MySQL with Python and Django
