@@ -169,6 +169,7 @@ to the settings.py file<br/>
 * 
 # CRUD Operation
 * [Single Model Records](https://www.webforefront.com/django/singlemodelrecords.html)
+* [Many to Many Relationships](https://github.com/csev/dj4e-samples/blob/master/bookmany/models.py)
 
 # MySQL
 ## Setting up MySQL with Python and Django
